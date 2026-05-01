@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0a0d08">
+    <title>Stradify | Gənclər üçün təcrübə və ilk iş platforması</title>
+    <link rel="icon" href="img/apple_logo.webp">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-box">ST</div>
+                <span class="logo-text">Stradify</span>
+            </div>
+            <nav class="nav-links">
+                <a href="#" class="active">Vakansiyalar</a>
+                <a href="#">Şirkətlər</a>
+                <a href="#">Tələbələr</a>
+                <a href="#">Karyera məsləhətləri</a>
+            </nav>
+            <div class="nav-actions">
+                <div class="lang-switcher">
+                    <span class="active">AZ</span>|<a href="#">EN</a>|<a href="#">RU</a>
+                </div>
+                <a href="#" class="btn btn-outline">İşəgötürənlər üçün</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content text-center">
+                <h1 class="hero-title">
+                    Uyğun vakansiyanı tap<br>və müraciət et
+                </h1>
+                
+                <div class="hero-filter-unit">
+                    <div class="filter-input-group search-group">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="İxtisas, bacarıq (məs: staj, dizayner)">
+                    </div>
+                    <div class="filter-separator"></div>
+                    <div class="filter-input-group">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <select>
+                            <option value="">Bütün şəhərlər</option>
+                            <option value="baku">Bakı</option>
+                        </select>
+                    </div>
+                    <div class="filter-separator"></div>
+                    <div class="filter-input-group">
+                        <i class="fas fa-briefcase"></i>
+                        <select>
+                            <option value="">Karyera səviyyəsi</option>
+                            <option value="intern">Təcrübə</option>
+                            <option value="entry">Giriş səviyyəsi</option>
+                            <option value="specialist">Mütəxəssis</option>
+                        </select>
+                    </div>
+                    <div class="filter-separator"></div>
+                    <div class="filter-input-group">
+                        <i class="fas fa-laptop-house"></i>
+                        <select>
+                            <option value="">İş modeli</option>
+                            <option value="office">Ofisdən</option>
+                            <option value="hybrid">Hibrid</option>
+                            <option value="remote">Uzaqdan</option>
+                        </select>
+                    </div>
+                    <button class="btn btn-primary filter-btn">Filtrlə</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Vakansiyalar -->
+        <section class="vacancies-section">
+            <div class="container portion-header">
+                <h2>Seçilmiş Vakansiyalar</h2>
+                <a href="#" class="view-all">Bütün vakansiyalar <i class="fas fa-arrow-right"></i></a>
+            </div>
+            
+            <div class="container v-cards-container">
+                <div class="job-card">
+                    <div class="job-card-header">
+                        <div class="job-logo">
+                            <img src="https://cdn.simpleicons.org/kapitalbank/1E2E4A" alt="Kapital Bank">
+                        </div>
+                        <div class="job-meta-top">
+                            <span class="badge new-badge">Yeni</span>
+                            <span class="job-posted">2 gün əvvəl</span>
+                        </div>
+                    </div>
+                    <div class="job-content">
+                        <h3>Intern - Digital Solutions Tribe</h3>
+                        <p class="company-name text-muted">Kapital Bank</p>
+                        <div class="job-tags">
+                            <span class="j-tag"><i class="fas fa-map-marker-alt"></i> Bakı</span>
+                            <span class="j-tag"><i class="fas fa-briefcase"></i> Təcrübə</span>
+                            <span class="j-tag"><i class="fas fa-clock"></i> Tam iş günü</span>
+                        </div>
+                    </div>
+                    <div class="job-footer">
+                        <span class="job-deadline">Son müraciət: 20 May 2026</span>
+                    </div>
+                </div>
+
+                <div class="job-card">
+                    <div class="job-card-header">
+                        <div class="job-logo pb-logo">
+                            <img src="https://cdn.simpleicons.org/pasha/1E2E4A" alt="Pasha Insurance">
+                        </div>
+                        <div class="job-meta-top">
+                            <span class="job-posted">1 həftə əvvəl</span>
+                        </div>
+                    </div>
+                    <div class="job-content">
+                        <h3>Data analitiki</h3>
+                        <p class="company-name text-muted">PASHA Insurance</p>
+                        <div class="job-tags">
+                            <span class="j-tag"><i class="fas fa-map-marker-alt"></i> Bakı</span>
+                            <span class="j-tag"><i class="fas fa-briefcase"></i> Giriş səviyyəsi</span>
+                            <span class="j-tag"><i class="fas fa-laptop-house"></i> Hibrid</span>
+                        </div>
+                    </div>
+                    <div class="job-footer">
+                        <span class="job-deadline">Son müraciət: 15 May 2026</span>
+                    </div>
+                </div>
+
+                <div class="job-card">
+                    <div class="job-card-header">
+                        <div class="job-logo">
+                            <img src="https://cdn.simpleicons.org/cocacola/1E2E4A" alt="Coca-Cola CCI">
+                        </div>
+                        <div class="job-meta-top">
+                            <span class="job-posted">4 gün əvvəl</span>
+                        </div>
+                    </div>
+                    <div class="job-content">
+                        <h3>Marketinq üzrə təcrübəçi</h3>
+                        <p class="company-name text-muted">Coca-Cola CCI</p>
+                        <div class="job-tags">
+                            <span class="j-tag"><i class="fas fa-map-marker-alt"></i> Bakı</span>
+                            <span class="j-tag"><i class="fas fa-briefcase"></i> Təcrübə</span>
+                            <span class="j-tag"><i class="fas fa-building"></i> Ofis</span>
+                        </div>
+                    </div>
+                    <div class="job-footer">
+                        <span class="job-deadline">Son müraciət: 28 May 2026</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Companies (Təsdiqlənmiş İşəgötürənlər) -->
+        <section class="companies-h-section">
+            <div class="container portion-header">
+                <h2>Təsdiqlənmiş İşəgötürənlər</h2>
+                <a href="#" class="view-all">Bütün şirkətlər <i class="fas fa-arrow-right"></i></a>
+            </div>
+            
+            <div class="container comp-h-container">
+                <div class="comp-h-card">
+                    <div class="comp-logo"><img src="https://cdn.simpleicons.org/kapitalbank/1E2E4A" alt="Kapital Bank"></div>
+                    <div class="comp-info">
+                        <h4>Kapital Bank</h4>
+                        <span class="vacancy-count">4 aktiv vakansiya</span>
+                    </div>
+                </div>
+                <div class="comp-h-card">
+                    <div class="comp-logo"><img src="https://cdn.simpleicons.org/miro/1E2E4A" alt="Miro"></div>
+                    <div class="comp-info">
+                        <h4>Miro</h4>
+                        <span class="vacancy-count">2 aktiv vakansiya</span>
+                    </div>
+                </div>
+                <div class="comp-h-card">
+                    <div class="comp-logo pb-logo"><img src="https://cdn.simpleicons.org/pasha/1E2E4A" alt="PASHA"></div>
+                    <div class="comp-info">
+                        <h4>PASHA Insurance</h4>
+                        <span class="vacancy-count">5 aktiv vakansiya</span>
+                    </div>
+                </div>
+                <div class="comp-h-card">
+                    <div class="comp-logo"><img src="https://cdn.simpleicons.org/cocacola/1E2E4A" alt="Coca-cola"></div>
+                    <div class="comp-info">
+                        <h4>Coca-Cola CCI</h4>
+                        <span class="vacancy-count">1 aktiv vakansiya</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Value Proposition / Niyə Stradify? -->
+        <section class="value-prop-section">
+            <div class="container text-center mb-5">
+                <h2>Niyə Stradify?</h2>
+                <p class="section-subtext">Axtarış daha aydın, seçim daha dəqiq olsun</p>
+            </div>
+            
+            <div class="container vp-grid">
+                <div class="vp-card">
+                    <div class="vp-icon"><i class="fas fa-check-shield"></i></div>
+                    <h3>Təsdiqlənmiş vakansiyalar</h3>
+                    <p>Bütün elanlar yoxlanılır və yalnız aktual olan gənc vakansiyaları platformaya əlavə edilir.</p>
+                </div>
+                <div class="vp-card">
+                    <div class="vp-icon"><i class="fas fa-eye"></i></div>
+                    <h3>Şəffaf məlumatlar</h3>
+                    <p>Maaş aralığı, iş modeli (ofis, hibrid, remote) və komanda mühiti haqqında aydın məlumat alırsan.</p>
+                </div>
+                <div class="vp-card">
+                    <div class="vp-icon"><i class="fas fa-bolt"></i></div>
+                    <h3>Gənclərə özəl hədəfləmə</h3>
+                    <p>Platformada təcrübə, giriş səviyyəsi və mütəxəssis vakansiyaları ayrıca göstərilir.</p>
+                </div>
+                <div class="vp-card">
+                    <div class="vp-icon"><i class="fas fa-id-card"></i></div>
+                    <h3>Hərtərəfli şirkət profilləri</h3>
+                    <p>Müraciət etməzdən əvvəl şirkətin iş mühiti, mədəniyyəti və işçi rəyləri ilə tam tanış olursan.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

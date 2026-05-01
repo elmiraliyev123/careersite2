@@ -1,0 +1,30 @@
+{
+  "name": "careerapple",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "ingest": "npx --yes tsx scripts/run-ingestion.ts",
+    "ingest:dry": "npx --yes tsx scripts/run-ingestion.ts --dry-run",
+    "revalidate:jobs": "npx --yes tsx scripts/run-revalidation.ts",
+    "review:sources": "npx --yes tsx scripts/review-sources.ts",
+    "source-cycle:daily": "npx --yes tsx scripts/run-daily-source-cycle.ts"
+  },
+  "dependencies": {
+    "lucide-react": "^1.14.0",
+    "next": "^16.2.4",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "@types/react": "^19.1.12",
+    "@types/react-dom": "^19.1.9",
+    "eslint": "^10.3.0",
+    "eslint-config-next": "^16.2.4",
+    "typescript": "^6.0.3"
+  }
+}
